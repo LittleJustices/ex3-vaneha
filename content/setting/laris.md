@@ -18,6 +18,9 @@ Creation is thin at the borders of the lake, and there are few good reasons to b
 Well is an odd sight on the horizon: outcroppings of white rock rise over the cliff face that was once a shore, somewhat reminiscent of a cluster of chanterelle mushrooms—a remnant of Wyld energies or the ravages of long lost weaponry, perhaps. Newer adobe buildings in the same white make up most human dwellings, along with the occasional ancient building intact enough to have been repurposed. The town is ringed with wards on paper and iron.
 
 Well is the safest place at the shores of Hundred Gasps Lake. It is an oasis and one of the region's few permanent settlements, but many nomadic groups stop by on their circuit to trade and rest. It consists of the ruins of a minor city from Laris' golden age, then insignificant enough to have escaped the worst of that terrible war. It was merely mostly deserted, rather than wiped off the map, and contains a treasure worth more than gold in this place: a still-functioning device from the lost age that pumps water from the depths of the earth, water that the lake has long since lost.
+
+> [!NOTE]- Meta
+> Well and Hundred Gasps Lake are strongly inspired by Stellard and the Dusk Sea from Atelier Shallie, for a point of reference.
 # The Dead Observatory
 
 Laris only became Dead after the fall of the Shogunate, ravaged in an event known as Hesiesh's Breath, and accordingly the ruined cities there largely date back to that era. The Dead Observatory, situated on what was once an island in Hundred Tongues Lake, is a known exception, but that area bore the worst of the devastation, and is so dangerous even the scavenger lords who brave Laris think twice about attempting to explore. No one's ever been able to prove to have entered it—until last winter, when a small party did just that.

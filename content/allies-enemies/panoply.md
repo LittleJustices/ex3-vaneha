@@ -34,6 +34,9 @@ It gives its wearer two abilities while attuned:
 
 The mask was originally part of Sakamori's armor, meant to fit into the missing helmet. It costs one mote to attune by itself, but when worn together with the armor, both its artifact rating and attunement cost are subsumed into the armor's.
 
+# The Slain Rukh
+
+The carcass of a legendary beast is itself precious. After portioning out everyone's fair share, you're left with rare materials that can be used to justify commissioning one sorcerous working, a project to craft one artifact, or a project to outfit a battlegroup up to Size 3 with exceptional arms or armor, of a nature fitting the rukh. Alternatively, they can be used as a bargaining chip to get a favor in that general ballpark. The details of what is used can be decided post-hoc based on what ends up being done with them. The feathers and bones make good candidates for weapons and armor (or stuff that flies if you're feeling spicy); talons, beak, and horn could hold enchantments or be powdered traditional Chinese medicine style; dried organs can be ingredients for stuff; a big skull's always a good centerpiece for something.
 # Treasures of the Suzugion
 
 ## Audient Brushes
