@@ -1,6 +1,8 @@
 ---
 title: Jibei, City of the Sword
 draft: false
+tags:
+  - locations
 ---
 > Great Edo—  
 > even for a monkey without tricks,  

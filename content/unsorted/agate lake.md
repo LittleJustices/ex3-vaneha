@@ -1,7 +1,9 @@
 ---
 title: On Agate Lake
 draft: false
-tags: []
+tags:
+  - locations
+  - unsorted
 ---
 
 \[09:20]Atiye: Regarding the sacred metal that's mined at the bottom of the lake, I'm thinking it is not particularly better than good steel, but it comes out needing minimal processing to be that good and has a distinctive nacreous hue when worked and polished just right. Even a plain blade forged by a skilled smith is pretty to look at all by itself but clan Uema's smiths also know treatments that allow them to work elaborate patterns into the finish without marking or etching the metal itself, and spirits tend to instantly recognize the metal

@@ -1,7 +1,8 @@
 ---
 title: Some Cities
 draft: false
-tags: []
+tags:
+  - locations
 ---
 
 Here is a list of cities mentioned or briefly described in Eight Directions, to be expanded at a later date.

@@ -1,7 +1,8 @@
 ---
 title: On Money
 draft: false
-tags: []
+tags:
+  - unsorted
 ---
 
 \[08:06]Atiye: Speaking of which \[weirdo fantasy currencies\] I figure Vaneha follows the silver standard, though the post-unification sword princes have taken some pains to mint their own coins in accordance with the standard after having had to import currency for a long time

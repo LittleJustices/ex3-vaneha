@@ -3,6 +3,7 @@ title: On the City of the Sword
 description: The layout of Jibei
 tags:
   - unsorted
+  - locations
 ---
 
 Speaking of \[the 20%-80% rule\] I suspect a factor in Jibei's renowned beauty is that its area is disproportionately taken up by the residences of all those clan hostages and their retinues, compared to the fraction of the total population they make up. The city is planned and architected geomantically, but also practically, such that the quarters of common folk are interspersed and easily overlooked
