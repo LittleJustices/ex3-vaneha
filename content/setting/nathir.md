@@ -1,6 +1,6 @@
 ---
 title: Nathir
-draft: true
+draft: false
 tags:
   - locations
 description: A Port, Conquered
